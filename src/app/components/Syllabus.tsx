@@ -21,23 +21,23 @@ const syllabusData: Semester[] = [
     subjects: [
       {
         name: 'English - I',
-        units: ['Grammar & Composition', 'Writing Skills', 'Vocabulary Building', 'Comprehension & Analysis']
+        units: ['Grammar I', 'Grammar II', 'Writing', 'Vocabulary','Listening & Reading']
       },
       {
         name: 'Indian History',
-        units: ['Ancient India', 'Medieval Period', 'British Colonial Rule', 'Freedom Struggle']
+        units: ['Indian Cultural', 'Legal Systems', 'advent of Islam', 'European Liberal','Economic History']
       },
       {
         name: 'Political Science - I',
-        units: ['Theory of State', 'Government & Governance', 'Sovereignty & Authority', 'Political Ideologies']
+        units: ['Political Theory', 'Indian Political', 'Political and Legal Sovereignty', 'Organization of Government','Legislature, Executive and Judiciary']
       },
       {
         name: 'Legal Language & Legal Writing',
-        units: ['Legal Terminology', 'Legal Writing Techniques', 'Pleadings & Drafting', 'Legal Citations']
+        units: ['Courts and hierarchy ', 'Civil laws', 'Criminal laws', 'Legal Writing','Search of Legal Material']
       },
       {
         name: 'History of Courts & Legal Profession',
-        units: ['Evolution of Judicial System', 'Court Hierarchy', 'Legal Profession in India', 'Bar Council & Ethics']
+        units: ['Evolution Courts', 'Indian High Courts Act', 'Legislature', 'Indian Council Act','Legal Profession']
       }
     ]
   },
@@ -46,23 +46,23 @@ const syllabusData: Semester[] = [
     subjects: [
       {
         name: 'English - II',
-        units: ['Advanced Writing', 'Literary Analysis', 'Communication Skills', 'Professional English']
+        units: ['Writing Writing', 'Argumentation', 'Presentation', 'Vocabulary','Phonetics']
       },
       {
         name: 'Political Science - II',
-        units: ['Indian Constitution', 'Political Processes', 'Democracy & Rights', 'Contemporary Politics']
+        units: ['Concept of Power', 'Legitimacy of power', 'Utilitarianism', 'obedience to unjust laws','The problem of punishment']
       },
       {
         name: 'Psychology',
-        units: ['Introduction to Psychology', 'Cognitive Processes', 'Social Psychology', 'Applied Psychology']
+        units: ['Introduction to Psychology', 'Developmental Psychology', 'Social Psychology', 'Communication','Counselling']
       },
       {
         name: 'Law of Torts',
-        units: ['General Principles', 'Specific Torts', 'Defenses', 'Remedies']
+        units: ['Nature of Law of Torts', 'Parties to proceedings', 'Specific Torts', 'Defamation','Extinction of liability']
       },
       {
         name: 'Consumer Protection Law',
-        units: ['Consumer Rights', 'Consumer Disputes', 'Redressal Mechanisms', 'E-commerce & Consumer Protection']
+        units: ['Protection Movement', 'U.N. Guidelines', 'The Consumer Protection Act', 'Mechanism under the C.P. Act','Remedies under the C.P. Act']
       }
     ]
   },
@@ -70,20 +70,24 @@ const syllabusData: Semester[] = [
     semester: 3,
     subjects: [
       {
-        name: 'Sociology',
-        units: ['Sociological Concepts', 'Social Structure', 'Social Change', 'Indian Society']
+        name: 'Sociology - I',
+        units: ['Introduction to Sociological', 'Basic Concepts', 'Methods', 'Social Institutions','Social Stratification And Mobility']
       },
       {
-        name: 'Contract Law - I',
-        units: ['Formation of Contract', 'Capacity & Consent', 'Consideration', 'Legality of Object']
+        name: 'Political Science - III',
+        units: ['World Community', 'National Power', 'Conflicts', 'Avoidance of War and Facilitation','Inter-governmental organisations and their constituent instruments']
+      },
+      {
+        name: 'Economics - I',
+        units: ['Economics as a Science', 'General Principles of Economics', 'Markets', 'Control of Monopolies','Banking and Fiscal Policy']
+      },
+      {
+        name: 'Law of Contract - I',
+        units: ['valid Contract', 'Capacity of the parties', 'Discharge of Contracts', 'Quasi Contract','Specific Relief Act including 2018 Amendment']
       },
       {
         name: 'Family Law - I',
-        units: ['Hindu Law - Marriage', 'Hindu Law - Succession', 'Muslim Law Basics', 'Special Marriage Act']
-      },
-      {
-        name: 'Legal Methods',
-        units: ['Legal Research', 'Case Analysis', 'Statutory Interpretation', 'Legal Reasoning']
+        units: ['Sources of Hindu Law', 'Marriage', 'Matrimonial Remedies', 'Concept of Adoption','Succession']
       }
     ]
   },
@@ -91,20 +95,24 @@ const syllabusData: Semester[] = [
     semester: 4,
     subjects: [
       {
-        name: 'Contract Law - II',
-        units: ['Performance of Contract', 'Breach & Remedies', 'Quasi-Contracts', 'Sale of Goods Act']
+        name: 'Sociology - II',
+        units: ['Indian Cultural Tradition', 'Diversities in Indian Society', 'Major Institutions of Indian Society', 'Problems of Indian Society','Changing Trends in Indian Society']
+      },
+      {
+        name: 'Economics - II',
+        units: ['Indian economy', 'Planning', 'Agriculture', 'Industry','Trade policy and foreign investment']
+      },
+      {
+        name: 'Environmental Studies',
+        units: ['Environmental Studies', 'Environmental and Natural Resources', 'Environmental Pollution', 'Regional and Sectoral Issues','Social Issues and the Environment']
+      },
+      {
+        name: 'Law fo Contract - II',
+        units: ['Indemnity and Guarantee', 'Contract of Agency', 'Contract of Sale of Goods', 'Property','Contract of Partnership']
       },
       {
         name: 'Family Law - II',
-        units: ['Matrimonial Remedies', 'Maintenance & Alimony', 'Custody & Guardianship', 'Adoption Laws']
-      },
-      {
-        name: 'Property Law',
-        units: ['Transfer of Property', 'Easements', 'Mortgages', 'Leases & Licenses']
-      },
-      {
-        name: 'Jurisprudence',
-        units: ['Schools of Jurisprudence', 'Legal Concepts', 'Rights & Duties', 'Legal Personality']
+        units: ['Muslim Law', 'Divorce', 'Parentage', 'Waqf','Special Marriage Act, 1954']
       }
     ]
   },
@@ -112,20 +120,23 @@ const syllabusData: Semester[] = [
     semester: 5,
     subjects: [
       {
-        name: 'Criminal Law - I (BNS 2023)',
-        units: ['General Principles', 'Offenses Against Person', 'Offenses Against Property', 'General Exceptions']
+        name: 'Criminal Law - I',
+        units: ['Crime', 'General Explanations', 'Offences against Woman and Child', 'Offences affecting Human Life','Offences affecting Human Body']
       },
       {
         name: 'Constitutional Law - I',
-        units: ['Fundamental Rights', 'Directive Principles', 'Fundamental Duties', 'Constitutional Remedies']
+        units: ['Constitution', 'Nature and Salient Features', 'Right to Equality ', 'Rights against Exploitation','Directive Principles of State Policy']
       },
       {
         name: 'Corporate Law - I',
-        units: ['Company Formation', 'Share Capital', 'Directors & Meetings', 'Corporate Governance']
+        units: ['Corporate Personality', 'Promoters', 'Shares & Stock', 'Directors','Accounts and Audit']
       },
       {
-        name: 'Administrative Law',
-        units: ['Principles of Administrative Law', 'Delegated Legislation', 'Administrative Tribunals', 'Judicial Review']
+        name: 'Environmental Law',
+        units: ['meaning and definition of environment', 'Common Law remedies against pollution', 'law relating to the preservation', 'Art. 48A and Art. 51A(g)','International Environmental Regime']
+      },{
+        name: 'Law of Evidence',
+        units: ['Bharatiya Sakshya Adhiniyam', 'Admissions & Confessions', 'Relevancy of Judgments', 'Rules relating to Burden','Competency to testify']
       }
     ]
   },
@@ -134,19 +145,23 @@ const syllabusData: Semester[] = [
     subjects: [
       {
         name: 'Criminal Law - II (BNS 2023)',
-        units: ['Offenses Against State', 'Public Tranquility', 'Public Servants', 'Special Crimes']
+        units: ['Offences against State', 'Offences Relating to Currency', 'Contempt of the Lawful Authority', 'Offences relating to Religion','Offences relating to Documents and Property Marks']
       },
       {
         name: 'Constitutional Law - II',
-        units: ['Parliament & Legislature', 'Executive Powers', 'Judiciary', 'Federal Structure']
+        units: ['Legislature under Indian Constitution', 'Judiciary under Constitution', 'Centre State Relations', 'Liability of State in Torts and Contracts','Emergency']
       },
       {
         name: 'Corporate Law - II',
-        units: ['Corporate Finance', 'Mergers & Acquisitions', 'Winding Up', 'Corporate Insolvency']
+        units: ['Securities Contracts', 'Securities and Exchange Board of India Act', 'Depositories Act, 1996', 'Competition Act, 2002','Foreign Exchange Management Act,']
       },
       {
-        name: 'Law of Evidence (BSA 2023)',
-        units: ['Relevancy of Facts', 'Admissions & Confessions', 'Examination of Witnesses', 'Burden of Proof']
+        name: 'Jurisprudence',
+        units: ['Jurisprudence', 'Sources of Law', 'Persons', 'Obligation','Ownership']
+      },
+      {
+        name: 'Law of Property',
+        units: ['concept of property', 'Doctrine of Election', 'Sale', 'Lease','Easements']
       }
     ]
   },
@@ -154,20 +169,24 @@ const syllabusData: Semester[] = [
     semester: 7,
     subjects: [
       {
-        name: 'Labour & Industrial Law',
-        units: ['Industrial Disputes', 'Trade Unions', 'Social Security', 'Working Conditions']
+        name: 'Labour Law - I',
+        units: ['Concept of Labour', 'Prevention and Settlement', 'Authorities under the ID Code', 'Standing Orders','Disciplinary proceedings in Industries']
       },
       {
-        name: 'Environmental Law',
-        units: ['Environmental Jurisprudence', 'Pollution Control', 'Wildlife Protection', 'Sustainable Development']
+        name: 'Public International Law',
+        units: ['introduction', 'State Recognition', 'Position of Individual', 'The Legal Regime of the Seas','International Organizations']
       },
       {
-        name: 'Intellectual Property Rights',
-        units: ['Copyright Law', 'Trademark Law', 'Patent Law', 'Trade Secrets']
+        name: 'Administrative Law',
+        units: ['Nature and scope of Administrative Law', 'Basic concepts of Administrative Law', 'Classification of Administrative functions', 'Judicial Control of Administrative Action','Remedies available against the State']
       },
       {
-        name: 'Land Laws',
-        units: ['Land Revenue', 'Land Acquisition', 'Land Reforms', 'Urban Land Ceiling']
+        name: 'Laws of Insurance',
+        units: ['Growth of Insurance Business in India', 'Kinds of Insurance', 'Scope of Marine Insurance', 'Nature of Fire Insurance Contract','Social Control on Insurance Business']
+      },
+      {
+        name: 'Intellectual Property Law',
+        units: ['Introduction', 'Evolution of IPRs', 'Copyright', 'Trademarks','Patents']
       }
     ]
   },
@@ -175,20 +194,24 @@ const syllabusData: Semester[] = [
     semester: 8,
     subjects: [
       {
-        name: 'Cyber Law',
-        units: ['IT Act 2000', 'Cyber Crimes', 'E-commerce Regulations', 'Digital Evidence']
+        name: 'Labour Law - II',
+        units: ['The Remunerative Aspects', 'Bonus', 'Employees Security and Welfare aspect', 'Employees Provident Fund','The Factories Act 1948']
       },
       {
-        name: 'Human Rights Law',
-        units: ['Human Rights Framework', 'International Conventions', 'NHRC & SHRC', 'Enforcement Mechanisms']
+        name: 'Interpretation Of Statutes',
+        units: ['Statutes', 'Rule of Interpretation', 'Penal Statutes', 'External Aids to Interpretation','Effect of Repeal']
       },
       {
-        name: 'Banking & Insurance Law',
-        units: ['Banking Regulation', 'Negotiable Instruments', 'Insurance Contracts', 'SARFAESI Act']
+        name: 'Private International Law',
+        units: ['Material validity', 'Foreign Law', 'Concept of marriage', 'Legitimacy','Commercial contracts']
       },
       {
-        name: 'Taxation Law',
-        units: ['Direct Taxes', 'Indirect Taxes', 'GST Framework', 'Tax Procedures']
+        name: 'Land Law',
+        units: ['Classification of lands', 'Law Reforms before and after independence', 'Laws relating to acquisition of property', 'Laws relating to Ceiling on Land Holdings','Laws relating to alienation']
+      },
+      {
+        name: 'Citizenship And Emigration Law',
+        units: ['citizenship', 'Historical Evolution of Citizenship', 'Theories of Citizenship', 'commencement of the Constitution','Nature of Emigration']
       }
     ]
   },
@@ -196,20 +219,24 @@ const syllabusData: Semester[] = [
     semester: 9,
     subjects: [
       {
-        name: 'Alternative Dispute Resolution',
-        units: ['Arbitration', 'Mediation', 'Conciliation', 'Lok Adalats']
-      },
-      {
-        name: 'International Law',
-        units: ['Public International Law', 'State Sovereignty', 'Treaties', 'International Organizations']
+        name: 'Civil Procedure Code And Law Of Limitation',
+        units: ['Civil Procedure', 'Pleadings', 'Appearance and Examination of parties', 'Suits in Particular Cases','Law of Limitation']
       },
       {
         name: 'Criminal Procedure Code (BNSS)',
-        units: ['Investigation', 'Trial Procedures', 'Bail & Arrest', 'Appeals & Revision']
+        units: ['BNSS', 'Maintenance, policy', 'Trial, Charge, Inquiries and Bail', 'Administration of Criminal Justice','The Juvenile Justice']
       },
       {
-        name: 'Elective - I',
-        units: ['Choose from specializations', 'Advanced topics', 'Practical applications', 'Research methodology']
+        name: 'Law Of Banking And Negotiable Instruments',
+        units: ['History', 'Banker and Customer', 'Cheques', 'The Paying Banker','Bankers lien and set off']
+      },
+      {
+        name: 'Alternate Dispute Resolution',
+        units: ['ADR', 'The Arbitration and Conciliation Act, 1996', 'Other ADR Systems', 'EXERCISE','VIVA COCE']
+      },
+      {
+        name: 'Professional Ethics And Professional Accounting System',
+        units: ['Legal Profession in India', 'Seven lamps of advocacy', 'Disciplinary proceedings', 'RECORD','VIVA VOCE']
       }
     ]
   },
@@ -217,20 +244,24 @@ const syllabusData: Semester[] = [
     semester: 10,
     subjects: [
       {
-        name: 'Civil Procedure Code',
-        units: ['Jurisdiction', 'Pleadings', 'Trial Procedures', 'Execution & Appeals']
+        name: 'Law of Taxation',
+        units: ['power of taxation', 'Heads of Income and Computation', 'Law and Procedure', 'GST ACT, 2017 – intro','GST ACT, 2017 Registration']
       },
       {
-        name: 'Professional Ethics',
-        units: ['Advocacy Ethics', 'Bar Council Rules', 'Professional Conduct', 'Client Relations']
+        name: 'Information Technology Law',
+        units: ['Information Technology and Cyber Space', 'Information Technology Act, 2000', 'E-Commerce', 'Cyber Law and IPRs','Cyber Crimes']
       },
       {
-        name: 'Elective - II',
-        units: ['Specialized law subjects', 'Contemporary legal issues', 'Practical training', 'Internship']
+        name: 'Elective - I',
+        units: ['(A) LAW RELATING TO WOMEN', '(B) HUMAN RIGHTS LAW']
       },
       {
-        name: 'Dissertation/Moot Court',
-        units: ['Research Project', 'Moot Court Competition', 'Case Study', 'Final Presentation']
+        name: 'Drafting, Pleading And Conveyancing',
+        units: ['Drafting', 'Drafting', 'Conveyancing', 'PRACTICAL EXERCISES']
+      },
+      {
+        name: 'Observation Of Trial, Pre-Trial Preparations And Internship',
+        units: ['Moot Court', 'Observance of Trial in two case', 'Interviewing, Pre-Trial prep & Internship', 'Viva-voce']
       }
     ]
   }
