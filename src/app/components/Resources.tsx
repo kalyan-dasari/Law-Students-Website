@@ -1,5 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/app/components/ui/card';
 import { Button } from '@/app/components/ui/button';
+import { DownloadButton } from '@/app/components/ui/download-button';
 import { Book, FileText, Lightbulb, Download } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/app/components/ui/tabs';
 
@@ -95,10 +96,12 @@ export function Resources() {
                     </CardHeader>
                     <CardContent>
                       <div className="flex gap-2">
-                        <Button size="sm" className="gap-2">
-                          <Download className="h-4 w-4" />
-                          Download
-                        </Button>
+                        <DownloadButton
+                          size="sm"
+                          fileName={`${act.title}.pdf`}
+                          filePath={`/pdfs/resources/bare-acts/${act.title.toLowerCase().replace(/\s+/g, '-')}.pdf`}
+                          label="Download"
+                        />
                         <Button size="sm" variant="outline">
                           Read Online
                         </Button>
@@ -127,10 +130,12 @@ export function Resources() {
                 ))}
               </div>
               <div className="mt-6 text-center">
-                <Button variant="outline" className="gap-2">
-                  <Download className="h-4 w-4" />
-                  Download Complete Legal Maxims Dictionary
-                </Button>
+                <DownloadButton
+                  variant="outline"
+                  fileName="Legal-Maxims-Dictionary.pdf"
+                  filePath="/pdfs/resources/legal-maxims-dictionary.pdf"
+                  label="Download Complete Legal Maxims Dictionary"
+                />
               </div>
             </TabsContent>
 
@@ -150,10 +155,12 @@ export function Resources() {
                     </CardHeader>
                     <CardContent>
                       <div className="flex gap-2">
-                        <Button size="sm" className="gap-2">
-                          <Download className="h-4 w-4" />
-                          Download
-                        </Button>
+                        <DownloadButton
+                          size="sm"
+                          fileName={`${template.title}.pdf`}
+                          filePath={`/pdfs/resources/templates/${template.title.toLowerCase().replace(/\s+/g, '-')}.pdf`}
+                          label="Download"
+                        />
                         <Button size="sm" variant="outline">
                           Preview
                         </Button>
@@ -181,10 +188,11 @@ export function Resources() {
                 Access our complete legal dictionary containing definitions of commonly used legal terms, 
                 Latin phrases, and technical vocabulary essential for law students.
               </p>
-              <Button className="gap-2">
-                <Download className="h-4 w-4" />
-                Download Legal Dictionary
-              </Button>
+              <DownloadButton
+                fileName="Legal-Dictionary.pdf"
+                filePath="/pdfs/resources/legal-dictionary.pdf"
+                label="Download Legal Dictionary"
+              />
             </CardContent>
           </Card>
         </div>

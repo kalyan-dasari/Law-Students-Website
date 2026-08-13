@@ -1,5 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/app/components/ui/card';
 import { Button } from '@/app/components/ui/button';
+import { DownloadButton } from '@/app/components/ui/download-button';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/app/components/ui/tabs';
 import { FileText, Download, Calendar } from 'lucide-react';
 
@@ -88,9 +89,15 @@ export function PYQs() {
                                       </div>
                                     </div>
                                   </div>
-                                  <Button size="sm" variant="ghost" className="flex-shrink-0 ml-2">
-                                    <Download className="h-4 w-4" />
-                                  </Button>
+                                  <DownloadButton
+                                    size="sm"
+                                    variant="ghost"
+                                    fileName={`${paper.subject}-${paper.type}-${paper.year}.pdf`}
+                                    filePath={`/pdfs/pyqs/${paper.year}/${paper.subject.toLowerCase().replace(/\s+/g, '-')}-${paper.type.toLowerCase().replace(/\s+/g, '-')}.pdf`}
+                                    label=""
+                                    showIcon={true}
+                                    className="flex-shrink-0 ml-2"
+                                  />
                                 </div>
                               ))}
                             </div>
@@ -119,9 +126,15 @@ export function PYQs() {
                                       </div>
                                     </div>
                                   </div>
-                                  <Button size="sm" variant="ghost" className="flex-shrink-0 ml-2">
-                                    <Download className="h-4 w-4" />
-                                  </Button>
+                                  <DownloadButton
+                                    size="sm"
+                                    variant="ghost"
+                                    fileName={`${paper.subject}-${paper.type}-${paper.year}.pdf`}
+                                    filePath={`/pdfs/pyqs/${paper.year}/${paper.subject.toLowerCase().replace(/\s+/g, '-')}-${paper.type.toLowerCase().replace(/\s+/g, '-')}.pdf`}
+                                    label=""
+                                    showIcon={true}
+                                    className="flex-shrink-0 ml-2"
+                                  />
                                 </div>
                               ))}
                             </div>

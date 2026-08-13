@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/app/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/app/components/ui/accordion';
 import { Button } from '@/app/components/ui/button';
+import { DownloadButton } from '@/app/components/ui/download-button';
 import { FileText, Download, Book } from 'lucide-react';
 import { Badge } from '@/app/components/ui/badge';
 
@@ -367,10 +368,12 @@ export function Notes() {
                                 Comprehensive notes covering all topics in this unit. Includes theory, case laws, and important points for exams.
                               </p>
                               <div className="flex gap-2">
-                                <Button size="sm" className="gap-2">
-                                  <Download className="h-4 w-4" />
-                                  Download PDF
-                                </Button>
+                                <DownloadButton
+                                  size="sm"
+                                  fileName={`${subject.name}-${note.unit}.pdf`}
+                                  filePath={`/pdfs/notes/${subject.name.toLowerCase().replace(/\s+/g, '-')}/${note.unit.toLowerCase().replace(/\s+/g, '-')}.pdf`}
+                                  label="Download PDF"
+                                />
                                 <Button size="sm" variant="outline">
                                   View Online
                                 </Button>
